@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+
+
+@theme {
+  --color-burnt: #8A4A2F;
+  --color-terracotta: #B66A4E;
+  --color-olive: #6B5A39;
+  --color-tealdeep: #2E4A4D;
+  --color-cream: #F2E8D5;
+  --color-charcoal: #3B2F2F;
+}
+/* Hide scrollbar for Chrome, Safari */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox, Edge */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1.4s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeDelay {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fadeUp 1.2s ease-out forwards;
+}
+
+.fade-delay {
+  animation: fadeDelay 1.5s ease-out forwards;
+}
+
